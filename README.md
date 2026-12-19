@@ -11,20 +11,21 @@
 
 ## 2. Công nghệ
 
-| Thành phần | Công nghệ 
-| Backend | Python, FastAPI 
-| Kiến trúc Backend | Modular Monolith 
-| Database | PostgreSQL 
-| Database hosting | AWS RDS PostgreSQL 
-| Frontend | Vue 3 + TypeScript + Vite 
-| UI | Tailwind CSS 
-| Routing | Vue Router 
-| HTTP client | Axios 
-| Frontend state | Pinia 
-| ORM và migrations | SQLAlchemy + Alembic 
-| Container | Docker / Docker Compose 
-| Frontend hosting | AWS S3 + CloudFront
-| Backend hosting | AWS EC2 
+| Thành phần | Công nghệ |
+| --- | --- |
+| Backend | Python, FastAPI |
+| Kiến trúc Backend | Modular Monolith |
+| Database | PostgreSQL |
+| Database hosting | AWS RDS PostgreSQL |
+| Frontend | Vue 3 + TypeScript + Vite |
+| UI | Tailwind CSS |
+| Routing | Vue Router |
+| HTTP client | Axios |
+| Frontend state | Pinia |
+| ORM và migrations | SQLAlchemy + Alembic |
+| Container | Docker / Docker Compose |
+| Frontend hosting | AWS S3 + CloudFront |
+| Backend hosting | AWS EC2 |
 
 ## 3. Kiến trúc dự kiến
 
