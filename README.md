@@ -7,7 +7,7 @@
 - **Tên dự án:** Shopee Clone
 - **Nhóm:** 3 thành viên
 - **Mục tiêu:** Xây dựng hệ thống thương mại điện tử gồm giao diện người dùng, REST API và cơ sở dữ liệu.
-- **Trạng thái:** Đang thiết kế và triển khai ban đầu; RDS đã tạo nhưng chưa kết nối Backend.
+- **Trạng thái:** Đã khởi tạo backend FastAPI với 8 router thử nghiệm. RDS đã tạo nhưng chưa kết nối Backend.
 
 ## 2. Công nghệ
 
@@ -81,12 +81,12 @@ shopee-clone/
 ├── backend/                 # FastAPI Modular Monolith
 │   └── app/
 │       ├── core/          # Cấu hình, DB, bảo mật
-│       └── modules/       # auth, users, shops, products, inventory, cart, orders, admin (dự kiến)
+│       └── modules/       # auth, users, shops, products, categories, carts, orders, admin
 ├── docker-compose.yml       # Nếu sử dụng Docker Compose
 └── README.md
 ```
 
-Cấu trúc thực tế sẽ được cập nhật khi nhóm thống nhất.
+Xem [cấu trúc backend hiện tại](backend/README.md) để biết cách các router hoạt động.
 
 ## 6. API dự kiến
 
@@ -103,11 +103,11 @@ Cấu trúc thực tế sẽ được cập nhật khi nhóm thống nhất.
 | POST | `/api/orders` | Tạo đơn hàng |
 | POST | `/api/shop-orders/{id}/cancel` | Buyer yêu cầu hủy đơn con theo Shop (dự kiến) |
 
-**Lưu ý:** Đây là API contract minh họa, chưa xác nhận endpoint thực tế.
+**Lưu ý** Các API nghiệp vụ trong bảng là ví dụ. Backend hiện có `GET /health`, `/docs`, `/openapi.json` và các route thử dưới `/api/v1`, ví dụ `GET /api/v1/products/ping`.
 
 ## 7. Cài đặt và chạy dự án
 
-> Cần bổ sung cấu trúc source thực tế, phiên bản Python/Node.js, file dependency, lệnh migration và cấu hình môi trường trước khi đưa ra hướng dẫn chạy chính thức.
+[Hướng dẫn cài đặt, chạy và kiểm thử backend](backend/README.md) dành cho Windows, Linux và macOS. Python 3.10 trở lên có thể chạy backend khi chưa có PostgreSQL hoặc Docker.
 
 Biến môi trường Backend dự kiến:
 
