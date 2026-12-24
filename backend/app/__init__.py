@@ -1,0 +1,1 @@
+"""Web Hust backend application."""
