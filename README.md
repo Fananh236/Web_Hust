@@ -117,6 +117,8 @@ DATABASE_URL=postgresql+psycopg://USER:PASSWORD@RDS_ENDPOINT:5432/DB_NAME
 
 Không commit file `.env`, mật khẩu, token hoặc AWS credentials. Cần cấu hình Security Group, quyền truy cập và TLS phù hợp cho RDS.
 
+Cách cài đặt, chạy và kiểm thử frontend: xem [frontend/README.md](frontend/README.md).
+
 
 ## 8.Lưu trữ và triển khai
 
