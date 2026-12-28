@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* Màu tạm thời, sẽ cập nhật sau khi nhóm duyệt mockup. */
+@theme {
+  --color-primary: #ee4d2d;
+  --color-primary-dark: #d73211;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-100 text-neutral-900 antialiased;
+  }
+}
