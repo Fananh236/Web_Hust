@@ -107,7 +107,17 @@ Cấu trúc thực tế sẽ được cập nhật khi nhóm thống nhất.
 
 ## 7. Cài đặt và chạy dự án
 
-> Cần bổ sung cấu trúc source thực tế, phiên bản Python/Node.js, file dependency, lệnh migration và cấu hình môi trường trước khi đưa ra hướng dẫn chạy chính thức.
+Backend được chia theo domain trong `backend/app/modules/`; ứng dụng FastAPI bắt đầu tại `backend/app/main.py`. Cài dependency backend bằng:
+
+```powershell
+python -m pip install -r backend/requirements.txt
+```
+
+Các model SQLAlchemy nằm trong `backend/app/modules/*/models.py`; metadata dùng chung được khai báo tại `backend/app/core/database.py`. Có thể chạy API scaffold bằng `uvicorn backend.app.main:app --reload`. Alembic, cấu hình kết nối và migration chưa được thiết lập.
+
+Model giữ nguyên ràng buộc `shops.owner_id UNIQUE` trong DDL, nên hiện mỗi user chỉ có thể sở hữu tối đa một shop; điều này chưa khớp quy tắc Seller sở hữu nhiều Shop ở trên.
+
+> Phiên bản Python/Node.js và hướng dẫn chạy ứng dụng đầy đủ vẫn cần được xác nhận.
 
 Biến môi trường Backend dự kiến:
 
